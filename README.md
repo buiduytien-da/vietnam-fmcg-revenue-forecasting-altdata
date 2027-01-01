@@ -5,7 +5,7 @@
 Project nghiên cứu khả năng ứng dụng dữ liệu thay thế (**Alt-data**) từ sàn TMĐT Shopee và Google Trends để dự báo doanh thu thuần hàng quý cho 5 doanh nghiệp niêm yết trên HOSE (**KDC, MCH, PNJ, SAB, VNM**), giúp khắc phục độ trễ công bố báo cáo tài chính truyền thống.
 
 * **Báo cáo toàn văn (Tiếng Anh):** [Xem Thesis PDF tại đây](./report/Thesis_Revenue_Forecasting_AltData.pdf)
-* **Pipeline thực thi:** [Xem toàn bộ Notebooks tại đây](./notebooks/)
+* **Pipeline code:** [Xem toàn bộ Notebooks tại đây](./notebooks/)
 
 ---
 
